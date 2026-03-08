@@ -293,7 +293,7 @@ fn page_completions<C: Candidate, H: Helper, P: Prompt + ?Sized>(
 ) -> Result<Option<Cmd>> {
     use std::cmp;
 
-    let min_col_pad = 2;
+    let min_col_pad = 1;
     let cols = s.out.get_columns();
     let max_width = cmp::min(
         cols,
